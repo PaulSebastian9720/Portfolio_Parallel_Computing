@@ -1,0 +1,122 @@
+19 de diciembre de 2026 · Copia local sin entorno previo. Se usó la caché local de uv.
+$ uv sync --offline --frozen --extra panel
+Using CPython 3.12.13
+Creating virtual environment at: .venv
+Installed 2 packages in 35ms
+ + pyside6-essentials==6.11.3
+ + shiboken6==6.11.3
+$ .venv/bin/python -V
+Python 3.12.13
+$ .venv/bin/python -m unittest discover -s pruebas -v
+test_metricas_y_orden (test_analisis.PruebaAnalisis.test_metricas_y_orden) ... ok
+test_rechaza_errores_de_protocolo (test_analisis.PruebaAnalisis.test_rechaza_errores_de_protocolo) ... ok
+test_archivo_ausente_o_danado (test_arranque.PruebaArranque.test_archivo_ausente_o_danado) ... ok
+test_archivo_ausente (test_configuracion.TestCargarCaso.test_archivo_ausente) ... ok
+test_campo_faltante (test_configuracion.TestCargarCaso.test_campo_faltante) ... ok
+test_costos_y_meta (test_configuracion.TestCargarCaso.test_costos_y_meta) ... ok
+test_defaults_editables_invalidos (test_configuracion.TestCargarCaso.test_defaults_editables_invalidos) ... ok
+test_descarga_invalida (test_configuracion.TestCargarCaso.test_descarga_invalida) ... ok
+test_horas (test_configuracion.TestCargarCaso.test_horas) ... ok
+test_json_mal_formado (test_configuracion.TestCargarCaso.test_json_mal_formado) ... ok
+test_json_original_valido_y_sin_alterar (test_configuracion.TestCargarCaso.test_json_original_valido_y_sin_alterar) ... ok
+test_limites_validos_de_meta (test_configuracion.TestCargarCaso.test_limites_validos_de_meta) ... ok
+test_raiz_no_es_objeto (test_configuracion.TestCargarCaso.test_raiz_no_es_objeto) ... ok
+test_rutas_invalidas (test_configuracion.TestCargarCaso.test_rutas_invalidas) ... ok
+test_combina_sin_modificar_original (test_configuracion.TestCombinarCaso.test_combina_sin_modificar_original) ... ok
+test_combinar_rechaza_invalidos (test_configuracion.TestCombinarCaso.test_combinar_rechaza_invalidos) ... ok
+test_cargar_devuelve_solo_enteros_reales (test_configuracion.TestTiposDelArchivo.test_cargar_devuelve_solo_enteros_reales) ... ok
+test_la_gui_sigue_aceptando_texto (test_configuracion.TestTiposDelArchivo.test_la_gui_sigue_aceptando_texto) ... ok
+test_textos_y_decimales_en_el_archivo (test_configuracion.TestTiposDelArchivo.test_textos_y_decimales_en_el_archivo) ... ok
+test_claves_extra_se_ignoran_y_no_se_muta (test_configuracion.TestValidarParametros.test_claves_extra_se_ignoran_y_no_se_muta) ... ok
+test_faltantes_y_tipo_incorrecto (test_configuracion.TestValidarParametros.test_faltantes_y_tipo_incorrecto) ... ok
+test_fuera_de_limites (test_configuracion.TestValidarParametros.test_fuera_de_limites) ... ok
+test_limites_validos (test_configuracion.TestValidarParametros.test_limites_validos) ... ok
+test_textos_de_la_gui (test_configuracion.TestValidarParametros.test_textos_de_la_gui) ... ok
+test_tipos_invalidos (test_configuracion.TestValidarParametros.test_tipos_invalidos) ... ok
+test_validos_enteros_y_tipos (test_configuracion.TestValidarParametros.test_validos_enteros_y_tipos) ... ok
+test_acepta_utf8_y_comas_en_texto (test_exportacion.TestExportacion.test_acepta_utf8_y_comas_en_texto) ... ok
+test_cancelada_o_con_error_sin_indicadores (test_exportacion.TestExportacion.test_cancelada_o_con_error_sin_indicadores) ... ok
+test_carpeta_inexistente (test_exportacion.TestExportacion.test_carpeta_inexistente) ... ok
+test_dieciocho_registros_y_valores (test_exportacion.TestExportacion.test_dieciocho_registros_y_valores) ... ok
+test_encabezado_y_columnas_de_la_guia (test_exportacion.TestExportacion.test_encabezado_y_columnas_de_la_guia) ... ok
+test_error_no_destruye_archivo_previo_ni_deja_temporales (test_exportacion.TestExportacion.test_error_no_destruye_archivo_previo_ni_deja_temporales) ... ok
+test_lista_vacia_solo_encabezado (test_exportacion.TestExportacion.test_lista_vacia_solo_encabezado) ... ok
+test_precision_decimales_y_booleanos (test_exportacion.TestExportacion.test_precision_decimales_y_booleanos) ... ok
+test_registros_invalidos (test_exportacion.TestExportacion.test_registros_invalidos) ... ok
+test_sobrescribe_y_no_deja_temporales (test_exportacion.TestExportacion.test_sobrescribe_y_no_deja_temporales) ... ok
+test_sesion_completa (test_integracion_gui.IntegracionGUI.test_sesion_completa) ... Tcl/Tk 9.0.3 9.0.3
+secuencial 10000 []
+multiproceso 10000 [6333, 6334]
+Cancelada con 9901 días
+ok
+test_comparar_aceleramiento_y_eficiencia (test_interfaz.TestLogicaPura.test_comparar_aceleramiento_y_eficiencia) ... ok
+test_comparar_excluye_cancelados_y_configs_distintas (test_interfaz.TestLogicaPura.test_comparar_excluye_cancelados_y_configs_distintas) ... ok
+test_consulta_sin_pausa_en_ambos_modos (test_interfaz.TestLogicaPura.test_consulta_sin_pausa_en_ambos_modos) ... ok
+test_indicadores_sin_datos_y_meta (test_interfaz.TestLogicaPura.test_indicadores_sin_datos_y_meta) ... ok
+test_registro_secuencial_sin_trabajadores (test_interfaz.TestLogicaPura.test_registro_secuencial_sin_trabajadores) ... ok
+test_cancelacion_muestra_avance_y_no_compara (test_interfaz.TestVentana.test_cancelacion_muestra_avance_y_no_compara) ... ok
+test_cierre_con_ejecucion_activa_espera_a_cerrado (test_interfaz.TestVentana.test_cierre_con_ejecucion_activa_espera_a_cerrado) ... ok
+test_cierre_en_reposo (test_interfaz.TestVentana.test_cierre_en_reposo) ... ok
+test_comparacion_secuencial_y_paralelo (test_interfaz.TestVentana.test_comparacion_secuencial_y_paralelo) ... ok
+test_ejecucion_completa_bloquea_progresa_y_desbloquea (test_interfaz.TestVentana.test_ejecucion_completa_bloquea_progresa_y_desbloquea) ... ok
+test_entradas_invalidas_no_inician (test_interfaz.TestVentana.test_entradas_invalidas_no_inician) ... ok
+test_error_de_trabajador_no_se_muestra_como_completa (test_interfaz.TestVentana.test_error_de_trabajador_no_se_muestra_como_completa) ... ok
+test_exportar_escribe_csv_con_las_ejecuciones (test_interfaz.TestVentana.test_exportar_escribe_csv_con_las_ejecuciones) ... ok
+test_exportar_sin_registros_avisa (test_interfaz.TestVentana.test_exportar_sin_registros_avisa) ... ok
+test_fallo_al_iniciar_se_informa (test_interfaz.TestVentana.test_fallo_al_iniciar_se_informa) ... ok
+test_repeticiones_se_numeran (test_interfaz.TestVentana.test_repeticiones_se_numeran) ... ok
+test_valores_iniciales_vienen_del_json (test_interfaz.TestVentana.test_valores_iniciales_vienen_del_json) ... ok
+test_cancelacion_antes_del_primer_lote (test_motor.PruebaMotor.test_cancelacion_antes_del_primer_lote) ... Cierre con procesos activos, códigos finales {6337: 0, 6338: 0}
+ok
+test_cancelacion_despues_de_consolidar_el_ultimo_dia (test_motor.PruebaMotor.test_cancelacion_despues_de_consolidar_el_ultimo_dia) ... ok
+test_cancelar_con_avance (test_motor.PruebaMotor.test_cancelar_con_avance) ... ok
+test_cierre_activo (test_motor.PruebaMotor.test_cierre_activo) ... ok
+test_equivalencia (test_motor.PruebaMotor.test_equivalencia) ... ok
+test_error_del_simulador (test_motor.PruebaMotor.test_error_del_simulador) ... ok
+test_extremos_y_repartos (test_motor.PruebaMotor.test_extremos_y_repartos) ... ok
+test_fallo_al_iniciar_segundo_proceso (test_motor.PruebaMotor.test_fallo_al_iniciar_segundo_proceso) ... ok
+test_fallo_secuencial_conserva_dia_previo_y_permite_reinicio (test_motor.PruebaMotor.test_fallo_secuencial_conserva_dia_previo_y_permite_reinicio) ... ok
+test_lote_duplicado (test_motor.PruebaMotor.test_lote_duplicado) ... ok
+test_lote_faltante_con_salida_normal (test_motor.PruebaMotor.test_lote_faltante_con_salida_normal) ... ok
+test_reparto_de_23_dias (test_motor.PruebaMotor.test_reparto_de_23_dias) ... ok
+test_resumen_incompleto_no_modifica_totales (test_motor.PruebaMotor.test_resumen_incompleto_no_modifica_totales) ... ok
+test_salida_inesperada (test_motor.PruebaMotor.test_salida_inesperada) ... ok
+test_filtros_y_ultima_pagina (test_panel.TestJornada.test_filtros_y_ultima_pagina) ... ok
+test_reproduccion_no_altera_resultados (test_panel.TestJornada.test_reproduccion_no_altera_resultados) ... ok
+test_dashboard_usa_ultima_configuracion_aplicada (test_panel.TestPanel.test_dashboard_usa_ultima_configuracion_aplicada) ... qt.qpa.fonts: Populating font family aliases took 36 ms. Replace uses of missing font family "Sans Serif" with one that exists to avoid this cost. 
+ok
+test_inicio_con_archivo_erroneo (test_panel.TestPanel.test_inicio_con_archivo_erroneo) ... ok
+test_sesion (test_panel.TestPanel.test_sesion) ... ok
+test_validacion_de_entradas (test_panel.TestPanel.test_validacion_de_entradas) ... ok
+test_ventana_activa_en_ambos_modos (test_panel.TestPanel.test_ventana_activa_en_ambos_modos) ... ok
+test_cancelacion (test_simulacion.SimulacionTest.test_cancelacion) ... ok
+test_dia_cero (test_simulacion.SimulacionTest.test_dia_cero) ... ok
+test_incidentes_extremos (test_simulacion.SimulacionTest.test_incidentes_extremos) ... ok
+test_limite_inclusivo_y_reinicio_del_reloj (test_simulacion.SimulacionTest.test_limite_inclusivo_y_reinicio_del_reloj) ... ok
+test_meta_inclusiva_y_solo_para_jornadas_completas (test_simulacion.SimulacionTest.test_meta_inclusiva_y_solo_para_jornadas_completas) ... ok
+test_orden_de_sorteos_y_relojes_extremos (test_simulacion.SimulacionTest.test_orden_de_sorteos_y_relojes_extremos) ... ok
+test_referencia_original (test_simulacion.SimulacionTest.test_referencia_original) ... ok
+test_ultimo_bloque_y_orden (test_simulacion.SimulacionTest.test_ultimo_bloque_y_orden) ... ok
+test_1000_dias_lotes_de_100_dos_trabajadores (test_trabajador.TestConSimuladorReal.test_1000_dias_lotes_de_100_dos_trabajadores) ... ok
+test_23_dias_lotes_de_10_dos_trabajadores (test_trabajador.TestConSimuladorReal.test_23_dias_lotes_de_10_dos_trabajadores) ... ok
+test_23_dias_lotes_de_10_un_trabajador (test_trabajador.TestConSimuladorReal.test_23_dias_lotes_de_10_un_trabajador) ... ok
+test_cancelado_antes_de_empezar (test_trabajador.TestEnProceso.test_cancelado_antes_de_empezar) ... ok
+test_lote_vacio_no_envia_resumen (test_trabajador.TestEnProceso.test_lote_vacio_no_envia_resumen) ... ok
+test_resultado_no_diccionario_es_error (test_trabajador.TestEnProceso.test_resultado_no_diccionario_es_error) ... ok
+test_cancelacion_con_avance_parcial (test_trabajador.TestProcesosReales.test_cancelacion_con_avance_parcial) ... ok
+test_centinela_inmediato (test_trabajador.TestProcesosReales.test_centinela_inmediato) ... ok
+test_dos_trabajadores_sin_duplicados_ni_faltantes (test_trabajador.TestProcesosReales.test_dos_trabajadores_sin_duplicados_ni_faltantes) ... ok
+test_espera_sin_tareas_y_cancelacion (test_trabajador.TestProcesosReales.test_espera_sin_tareas_y_cancelacion) ... ok
+test_fallo_de_simulacion (test_trabajador.TestProcesosReales.test_fallo_de_simulacion) ... ok
+test_ultimo_lote_corto_y_centinela (test_trabajador.TestProcesosReales.test_ultimo_lote_corto_y_centinela) ... ok
+
+----------------------------------------------------------------------
+Ran 95 tests in 10.341s
+
+OK
+$ .venv/bin/python -m src.analisis
+resumen.csv idéntico
+tiempos.png idéntico
+aceleramiento.png idéntico
+$ .venv/bin/python -c from PySide6.QtCore import QTimer; from PySide6.QtWidgets import QApplication; from src.panel.__main__ import main; QTimer.singleShot if False else None; from unittest.mock import patch; original=QApplication.exec; inicio=lambda app: (QTimer.singleShot(500,app.closeAllWindows), original())[1]; ctx=patch.object(QApplication,"exec",inicio); ctx.start(); raise SystemExit(main())
+Arranque y cierre de Vía correctos.
